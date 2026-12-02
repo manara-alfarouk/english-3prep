@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>إنجليزي تالتة إعدادي | مراجعة الترم الأول - الوحدات 4 و5 و6</title>
+<style>
+:root{
+  --bg:#0f1420; --bg2:#171f30; --card:#1c2637; --card2:#232f45;
+  --accent:#4f8cff; --accent2:#f5a623; --good:#2ecc71; --bad:#e74c3c;
+  --text:#eef2f8; --muted:#9aa7bd; --border:#2c3a52;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Segoe UI',Tahoma,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.8;min-height:100vh}
+header{background:linear-gradient(135deg,#1a2340,#0f1420);border-bottom:3px solid var(--accent);padding:22px 16px;text-align:center;position:sticky;top:0;z-index:50}
+header h1{font-size:1.5rem;color:var(--accent2)}
+header p{color:var(--muted);font-size:.9rem;margin-top:4px}
+nav{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;background:var(--bg2);padding:10px 8px;position:sticky;top:0;z-index:40;border-bottom:1px solid var(--border)}
+nav button{background:var(--card);color:var(--text);border:1px solid var(--border);border-radius:20px;padding:8px 14px;font-size:.85rem;cursor:pointer;font-family:inherit}
+nav button.active{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:bold}
+nav button:hover{border-color:var(--accent)}
+main{max-width:900px;margin:0 auto;padding:18px 14px 80px}
+section{display:none}
+section.active{display:block;animation:fade .3s}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1}}
+.card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:18px;margin-bottom:16px}
+.card h2{color:var(--accent2);font-size:1.25rem;margin-bottom:10px;border-right:4px solid var(--accent);padding-right:10px}
+.card h3{color:var(--accent);font-size:1.05rem;margin:14px 0 8px}
+.en{direction:ltr;text-align:left;font-family:'Segoe UI',Arial,sans-serif}
+.eng-text{background:var(--card2);border-radius:10px;padding:14px;margin:10px 0;font-size:.95rem;line-height:1.9}
+.badge{display:inline-block;background:var(--card2);border:1px solid var(--border);color:var(--accent2);border-radius:12px;padding:2px 10px;font-size:.75rem;margin-bottom:8px}
+table{width:100%;border-collapse:collapse;margin:10px 0;font-size:.9rem}
+th{background:var(--card2);color:var(--accent2);padding:8px;border:1px solid var(--border)}
+td{padding:8px;border:1px solid var(--border);vertical-align:top}
+.rule{background:var(--card2);border-radius:10px;padding:12px;margin:10px 0}
+.rule .ex{color:var(--muted);font-size:.85rem}
+.rule .frm{color:var(--accent2);font-weight:bold}
+.q{background:var(--card2);border-radius:10px;padding:14px;margin-bottom:12px}
+.q .qtext{font-weight:bold;margin-bottom:8px}
+.q .opt{display:block;background:var(--card);border:1px solid var(--border);border-radius:8px;padding:8px 12px;margin:6px 0;cursor:pointer;font-size:.92rem;transition:.15s}
+.q .opt:hover{border-color:var(--accent)}
+.q .opt.correct{background:#1e4630;border-color:var(--good);color:#b7f0cd}
+.q .opt.wrong{background:#4a1f24;border-color:var(--bad);color:#f5c0c0}
+.q .fb{font-size:.85rem;margin-top:6px;display:none}
+.q.done .fb{display:block}
+.btn{background:var(--accent);color:#fff;border:none;border-radius:10px;padding:10px 22px;font-size:1rem;cursor:pointer;font-family:inherit;font-weight:bold}
+.btn:hover{filter:brightness(1.1)}
+.btn.alt{background:var(--card2);border:1px solid var(--border);color:var(--text)}
+.score{display:none;text-align:center;background:var(--card2);border-radius:12px;padding:18px;margin-top:14px}
+.score b{color:var(--accent2);font-size:1.4rem}
+.progress-wrap{background:var(--card2);border-radius:12px;height:14px;overflow:hidden;margin:8px 0 16px}
+.progress-bar{height:100%;background:linear-gradient(90deg,var(--accent),var(--good));width:0%;transition:width .4s}
+.chapter{border-right:4px solid var(--accent2);padding-right:12px;margin:18px 0}
+.chapter h3{color:var(--accent2)}
+ul{padding-right:20px}li{margin:4px 0}
+.muted{color:var(--muted);font-size:.85rem}
+.top-link{display:inline-block;margin-top:10px;font-size:.8rem;color:var(--accent);text-decoration:none;cursor:pointer}
+.hero{text-align:center;padding:26px 10px}
+.hero h2{font-size:1.6rem;color:var(--accent2);margin-bottom:8px}
+.hero p{color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin-top:14px}
+.grid .card{margin:0;text-align:center;cursor:pointer}
+.grid .card:hover{border-color:var(--accent)}
+.grid .card h3{margin:0}
+.dia{direction:ltr;text-align:left;background:var(--card2);border-radius:10px;padding:14px;margin:10px 0;font-size:.92rem}
+.dia b{color:var(--accent2)}
+@media(max-width:520px){header h1{font-size:1.15rem}nav button{font-size:.75rem;padding:6px 9px}}
+</style>
+</head>
+<body>
+<header>
+  <h1>📚 إنجليزي تالتة إعدادي - الترم الأول</h1>
+  <p>مراجعة تفاعلية كاملة: الوحدات 4 و5 و6 + القواعد + القصة كاملة (The School Garden Project)</p>
+</header>
+<nav id="nav"></nav>
+<main id="main"></main>
+<script>
+const U4 = {
+  id:"u4", num:"الوحدة الرابعة", title:"Unit 4: Screen Time", icon:"📱",
+  intro:"الوحدة دي بتتكلم عن وقت الشاشة (Screen Time): فوايده وأضراره، وإزاي نوازن بين استخدام الموبايل والكمبيوتر وبين حياتنا الحقيقية، وإزاي مصر بتبني مستقبل ذكي بالتكنولوجيا.",
+  objectives:["تحدد الأفكار الرئيسية والتفاصيل في نصوص عن وقت الشاشة","تفرّق بين وقت الشاشة المفيد والضار","تعبّر عن رأيك في وقت الشاشة وتأثيره على حياتك","تكتب Blog post عن عاداتك مع الشاشة وأهدافك","تستخدم الـ Modals (must / can / can't / mustn't / should) والـ Connectors"],
+  lessons:[
+   {h:"Lesson 1: Screen Time", body:`<p class="en eng-text"><b>Screen time</b> means the total time a person spends looking at screens. These screens can include phones, computers, tablets, or TVs. Today, almost everyone uses screens for many activities.<br><br>But not all screen time is the same. Some of it is useful, like doing schoolwork or learning a new skill online. Other screen time, such as watching videos or playing games for hours, may not be helpful. Experts say young people should not spend more than two hours a day on entertainment screen time. It's important to balance screen use with physical activities.<br><br>Too much screen time can cause tired eyes, headaches, and trouble sleeping. Moreover, it can make it harder to focus and may make you stressed. So, to avoid these side effects, you should take short breaks during meals, before bedtime, and while doing your homework. You should also do other activities away from screens.</p>
+    <p class="muted">الترجمة: وقت الشاشة يعني إجمالي الوقت اللي الشخص بيقضيه قدام الشاشات. مش كل وقت الشاشة زي بعضه: فيه وقت مفيد زي المذاكرة وتعلم مهارة أونلاين، وفيه وقت ضار زي مشاهدة فيديوهات أو لعب لساعات. الخبراء بيقولوا إن الشباب مينفعش يقضوا أكتر من ساعتين يوميًا على شاشة الترفيه. لازم نوازن مع أنشطة بدنية، لأن الإفراط بيسبب إجهاد للعين وصداع ومشاكل نوم وصعوبة تركيز.</p>`},
+   {h:"Lesson 2: Egypt's Smart Future", body:`<p class="muted">درس استماع عن المشروعات الذكية في مصر زي المونوريل، وإن العادات الذكية للشاشة بتساعدنا نبني مستقبل أحسن. الشباب هم مستقبل مصر، وبناء عادات قوية بيجهزنا نبني بلد أحسن.</p>
+    <p class="en eng-text">Egypt is working on smart projects like the Monorail. Too much screen time makes you lose energy and focus. By building strong habits, we get ready to build a better country. Young people are the future of Egypt.</p>`},
+   {h:"Lesson 3: Balancing Screen Time", body:`<p class="en eng-text">Last weekend, I checked my screen time report. I was shocked — I used my phone for almost six hours each day! I didn't realize how often I picked it up. I want to make a change.<br><br>This week, I made a new plan. I will only use my phone for one hour after school. I will turn off social media notifications and keep my phone away when I study. Before bedtime, I will read a book or write in my journal. I also plan to spend more time outside and meet my friends in person.<br><br>I hope this plan helps me sleep better, feel less stressed, and have more time for fun activities. I know it won't be easy, but I want to feel more in control of my time. Little by little, I believe I can improve.</p>
+    <p class="muted">الترجمة: الكاتب اتصدم لما شاف تقرير وقت الشاشة: ٦ ساعات يوميًا! فعمل خطة: ساعة واحدة بس للموبايل بعد المدرسة، وقفل الإشعارات، ويبعد الموبايل وقت المذاكرة، ويقرا كتاب قبل النوم، ويقضي وقت أكتر بره ومع صحابه. عشان ينام أحسن ويقل توتره ويحس إنه مسيطر على وقته.</p>`},
+   {h:"Lesson 4: Story Time — The School Garden Project (Chapter 4)", body:`<p class="muted">رابع فصول قصة حديقة المدرسة: "Growing Success" — هتلاقيها كاملة في تبويب القصة.</p>`},
+   {h:"Lesson 5: Let's Talk — Talking About Screen Time", body:`<div class="dia"><b>Mother:</b> I think you should try to find a good balance between screen time for entertainment and other activities.<br><b>Son:</b> But mom, screens help me stay focused when I study.<br><b>Mother:</b> I see, but experts say screens can also be a big distraction if you're not careful.<br><b>Son:</b> So, how can I make my screen time more useful?<br><b>Mother:</b> You could set specific times for studying and breaks. Also, you must avoid using screens during meals or before bedtime.<br><b>Son:</b> I understand. I should also turn off notifications because they might distract me.<br><b>Mother:</b> Exactly! And remember, you need to balance your screen time with outdoor activities and reading.</div>
+    <p class="muted">المحادثة بتعلّمنا إزاي ندي نصيحة بطريقة مهذبة باستخدام should / could / must، ونستخدم connectors زي but / so / also / because عشان نربط أفكارنا.</p>`},
+   {h:"Lesson 6: Writing — A Blog Post", body:`<p class="muted">المطلوب في الكتابة: تكتب Blog post (حوالي 110 كلمة) عن عاداتك مع الشاشة وأهدافك. ابدأ بعنوان يجذب الانتباه، اشرح الموضوع، واختم بدعوة لفعل (call to action). استخدم كلمات الوحدة: screen time – develop – smart – waste – scrolling – reduce – plan – change – control – useful.</p>`}
+  ],
+  vocab:[["screen time","وقت الشاشة: إجمالي الوقت قدام الشاشات"],["balance","يوازن / يحافظ على التوازن بين الأشياء"],["useful","مفيد"],["entertainment","ترفيه"],["expert","خبير: شخص يعرف الكثير عن شيء"],["physical","متعلق بالجسم"],["stressed","متوتر / مجهد"],["focus","يركّز / تركيز"],["distraction","تشتيت: حاجة بتاخد انتباهك"],["smart","ذكي / بيستخدم التكنولوجيا"],["modern","حديث / متطور"],["focused","مركّز: مش سهل يتشتت"],["healthy","صحي"],["future","مستقبل"],["citizen","مواطن"],["connected","متصل / مرتبط"],["goal","هدف"],["reduce","يقلّل"],["control","تحكم / سيطرة"],["plan","خطة / يخطط"],["waste","يهدّر / إهدار"],["scrolling","تصفح سريع على الشاشة"],["develop","يطوّر"],["leader","قائد: شخص يقود مجموعة"],["eco-friendly","صديق للبيئة: غير ضار بالطبيعة"],["global responsibility","مسؤولية عالمية: الاهتمام بالأرض والأجيال القادمة"],["blame","يلوم / يحمل المسؤولية لشخص"],["natural fertilizers","أسمدة طبيعية"],["proud","فخور"],["side effects","آثار جانبية"]],
+  grammar:[
+   {h:"الأفعال الناقصة Modals (must / mustn't / can / can't / should / shouldn't)", rules:[
+     ["must + مصدر","للواجب والإلزام: You must follow safety rules. (يجب أن تتبع قواعد الأمان)"],
+     ["mustn't + مصدر","للمنع: You mustn't lie about your identity online. (ممنوع تكذب عن هويتك أونلاين)"],
+     ["can / can't + مصدر","للسماح / عدم السماح: You can change your settings."],
+     ["should / shouldn't + مصدر","للنصيحة: You should limit your screen time. (ينبغي / من الأفضل)"],
+     ["ملحوظة","بعد كل الأفعال الناقصة يأتي الفعل في المصدر بدون إضافات: You shouldn't make noise. (مش making)"]]},
+   {h:"الروابط Connectors", rules:[
+     ["While / Although / Even though","للتضاد والمقارنة: Although he is rich, he isn't happy. (رغم أنه غني)"],
+     ["On one hand ... On the other hand","لعرض الميزة والعيب: On one hand, technology helps us. On the other hand, it causes distractions."],
+     ["but / so / because / also","but للتضاد – so للنتيجة – because للسبب – also للإضافة"]]},
+   {h:"Present Simple و Future Forms", rules:[
+     ["Present Simple","للحقائق والعادات: Screens help me study. (هو/هي/غير العاقل: الفعل + s)"],
+     ["will + مصدر","للقرارات والخطط المستقبلية: I will turn off notifications before bedtime."]]}
+  ],
+  drills:[
+   {q:"You ................ make noise in the library.", o:["must","mustn't","can","may"], a:1, w:"mustn't = ممنوع (prohibition). المكتبة مكان هدوء."},
+   {q:"You ................ cross the road when the light is red.", o:["mustn't","must","can","should"], a:0, w:"عبور الطريق والإشارة حمرا ممنوع: mustn't."},
+   {q:"You ................ limit your screen time to stay healthy.", o:["mustn't","can't","should","don't"], a:2, w:"should للنصيحة."},
+   {q:"................ it is useful, it sometimes has lots of disadvantages.", o:["Because","Although","So","But"], a:1, w:"Although = رغم أن (تضاد)."},
+   {q:"................, technology helps us. On the other hand, it causes distractions.", o:["On one hand","In conclusion","Finally","At last"], a:0, w:"On one hand ... On the other hand لعرض وجهين."},
+   {q:"My mobile distracts me, ................ I can't control my time on it.", o:["because","so","but","although"], a:1, w:"so للنتيجة."},
+   {q:"You are always tired ................ you don't get enough sleep.", o:["so","because","but","while"], a:1, w:"because للسبب."},
+   {q:"Experts say young people shouldn't spend more than ................ hours a day on entertainment screen time.", o:["two","five","six","ten"], a:0, w:"الخبراء ينصحون بأقل من ساعتين ترفيه يوميًا."},
+   {q:"Too much screen time can cause tired eyes, headaches and trouble ................ .", o:["eating","sleeping","reading","walking"], a:1, w:"trouble sleeping = مشاكل في النوم."},
+   {q:"Something that takes attention away is a ................ .", o:["focus","balance","distraction","goal"], a:2, w:"distraction = تشتيت الانتباه."},
+   {q:"To keep things equal or in the right amount means to ................ .", o:["waste","balance","reduce","control"], a:1, w:"balance = يوازن."},
+   {q:"Using natural fertilizers and no harmful chemicals means using ................ methods.", o:["harmful","eco-friendly","hard","modern"], a:1, w:"eco-friendly = صديق للبيئة."}
+  ]
+};
+const U5 = {
+  id:"u5", num:"الوحدة الخامسة", title:"Unit 5: Design Thinking", icon:"💡",
+  intro:"الوحدة دي بتشرح التفكير التصميمي (Design Thinking): إزاي المصممين بيحلوا المشاكل خطوة بخطوة، وإزاي أي حد فينا يقدر يفكر زي المصمم ويحسّن العالم اللي حواليه.",
+  objectives:["تحدد الأفكار الرئيسية والتفاصيل في نصوص عن عملية الابتكار","تشرح خطوات Design Thinking","تعبّر عن أفكارك بوضوح عند عرض حل تصميمي","تكتب مراجعة (review) تشرح فيها خطوات عملية تصميم","تستخدم أدوات الترتيب (sequence adverbs) والأمر (imperatives)"],
+  lessons:[
+   {h:"Lesson 1: Think Like a Designer", body:`<p class="en eng-text"><b>"Think Like a Designer"</b><br>Designers are everyday problem-solvers. They create things that are useful, easy to understand, and fun to use. Whether it's a building, a phone app, or a daily schedule, a designer asks important questions like: "Who will use it?" "What do they need?" "How can I make it better?"<br><br>Great designers don't just draw pictures or make stylish objects; they explore ideas from different points of view and test simple models called <b>prototypes</b>. Creativity, listening, and curiosity are important skills in design. Designers think about the function of things and might help people organize their time or solve their problems.<br><br>Design thinking means caring about people and imagining better solutions. Anyone can be a designer – all you need is a creative mind and a need to improve the world around you.</p>
+    <p class="muted">الترجمة: المصممين حلّالين مشاكل يوميين. بيسألوا: مين هيستخدم المنتج؟ محتاج إيه؟ إزاي أحسّنه؟ بيستكشفوا أفكار من وجهات نظر مختلفة وبيختبروا نماذج أولية (prototypes). التفكير التصميمي يعني الاهتمام بالناس وتخيّل حلول أحسن — أي حد يقدر يكون مصمم!</p>`},
+   {h:"Lesson 2: Dream It, Build It", body:`<p class="muted">درس استماع عن "Design Sprint": عملية سريعة لحل مشكلة معقدة. الطلبة عملوا brainstorm لأكتر من 50 فكرة، واختاروا حل واختبروه. حل مشكلة حقيقية ممكن في Design Thinking.</p>
+    <p class="en eng-text">A design sprint is a process of solving complex problems quickly. First, students brainstormed many ideas — even crazy ones! Then, they defined the problem clearly. Next, they built a simple prototype. Finally, they tested it with real users.</p>`},
+   {h:"Lesson 3: See Through Their Eyes", body:`<p class="en eng-text"><b>See Through Their Eyes</b><br>Omar loved designing things. One day, his teacher gave the class a challenge: "How can we make life easier for new students at school?" Omar had a few ideas, but his teacher stopped him. "First, see through their eyes," she said. "You need to understand how they feel."<br><br>So Omar spent a day with a new student named Karim. He watched Karim closely. Karim didn't talk much. He looked confused and nervous. He didn't know where to sit or what to do during the break. Omar felt sorry. He remembered how hard it was when he was new.<br><br>Later, Omar and his group wrote down everything they noticed. Then they brainstormed ideas. They created a "Welcome Buddy" plan, a school map for new students, and a break-time corner for newcomers. When they tested the idea, the new students smiled and felt more relaxed. Omar learned something important: Good design starts with real people — and real feelings.</p>
+    <p class="muted">الترجمة: عمر حل مشكلة الطلبة الجداد إنه قضى يوم مع طالب جديد اسمه كريم، لاحظ إنه مرتبك ومتوتر، وبعدين فكر مع فريقه في حلول: خطة "Welcome Buddy" وخريطة للمدرسة وركن وقت الفسحة. التصميم الكويس بيبدأ بناس حقيقيين ومشاعر حقيقية.</p>`},
+   {h:"Lesson 4: Story Time — The School Garden Project (Chapter 5)", body:`<p class="muted">خامس فصول قصة حديقة المدرسة: "The Impact of Growth" — هتلاقيها كاملة في تبويب القصة.</p>`},
+   {h:"Lesson 5: Let's Talk — Design Thinking Conversation", body:`<div class="dia"><b>Layla:</b> Do you know what design thinking is?<br><b>Omar:</b> A little bit. It's about solving problems, right?<br><b>Layla:</b> Yes! First, you need to understand the people who will use your idea.<br><b>Omar:</b> Okay, and then?<br><b>Layla:</b> Then you brainstorm, which means coming up with many creative ideas.<br><b>Omar:</b> Sounds fun!<br><b>Layla:</b> After that, build a simple prototype and test it.<br><b>Omar:</b> And if it doesn't work?<br><b>Layla:</b> That's okay. The process can be improved, so you try again till it gets better.<br><b>Omar:</b> Got it! Keep it practical and useful.</div>
+    <p class="muted">نصيحة المحادثة: اسأل أسئلة عشان تخلي الكلام واضح زي "What's next?" وكرر الكلمات المهمة زي "prototype" عشان تبين إنك فاهم ومهتم.</p>`},
+   {h:"Lesson 6: Writing — Try, Learn, and Improve", body:`<p class="muted">المطلوب في الكتابة: تكتب review (حوالي 110 كلمة) عن مشروع تصميم لحل مشكلة باستخدام أدوات الترتيب. ابدأ بالمشكلة (Our idea is to... / We decided...), اشرح إزاي هتختبر الفكرة (We will test by...), وبعدين إزاي هتحسّنها (If students like it, we will... / If they don't, we can change...).</p>
+    <p class="en eng-text">First, our group wants to solve the problem of students forgetting their homework. Our idea is to make a colorful homework reminder chart. Next, we will test it by giving the chart to a group of students to use for one week. After that, we will ask for feedback from students and teachers. If students like it, we will print more charts. Finally, if they don't, we can change the design or add space for parents' notes.</p>`}
+  ],
+  vocab:[["designer","مصمم"],["design thinking","التفكير التصميمي: الاهتمام بالناس وتخيل حلول أفضل"],["prototype","نموذج أولي بسيط للتصميم"],["stylish","أنيق / جذاب"],["creativity","الإبداع: القدرة على إنتاج أفكار جديدة"],["point of view","وجهة نظر"],["schedule","جدول / قائمة أنشطة مخططة"],["solution","حل لمشكلة"],["comfort","راحة"],["practical","عملي: مناسب وفعّال"],["sprint","سباق قصير: عملية حل مشكلة معقدة بسرعة"],["crazy","مجنون / غير معتاد"],["ideation","توليد الأفكار (brainstorming)"],["brainstorm","يعصف ذهنيًا: يطلع أفكار كتير"],["define","يحدد المشكلة بوضوح"],["process","عملية: سلسلة خطوات لتحقيق شيء"],["come up with","يأتي بفكرة / يخترع"],["make sense","يكون منطقي / مفهوم"],["perfect","مثالي: في أحسن صورة ممكنة"],["buddy","رفيق / صديق"],["closely","عن قرب / بدقة"],["challenge","تحدي"],["confused","مرتبك / حيران"],["feedback","تغذية راجعة / رأي المستخدمين"],["improve","يحسّن"],["function","وظيفة الشيء"],["curiosity","الفضول"]],
+  grammar:[
+   {h:"أدوات الترتيب Sequence Adverbs", rules:[
+     ["To begin with: First / Firstly","للبداية: First, you need to understand the people."],
+     ["Next / Then / After that","للخطوات التالية: Then you brainstorm. After that, build a prototype."],
+     ["Finally / Lastly / In conclusion","للنهاية: Finally, test the prototype with real users."],
+     ["وظيفتها","بترتب الخطوات في أي عملية (process) في الكلام والكتابة."]]},
+   {h:"الأمر Imperatives", rules:[
+     ["الأمر المثبت: مصدر الفعل","Brainstorm as many ideas as possible. (الفعل في المصدر بدون to)"],
+     ["الأمر المنفي: Don't + مصدر","Don't judge ideas during brainstorming."],
+     ["Never + مصدر","نهي قوي جدًا: Never waste your time. (أقوى من Don't)"],
+     ["أخطاء شائعة","Don't be afraid ✓ (مش being) – Never try smoking ✓ (مش tries) – Don't open the window ✓"]]}
+  ],
+  drills:[
+   {q:"A simple model of a design is a ................ .", o:["schedule","prototype","process","solution"], a:1, w:"prototype = نموذج أولي."},
+   {q:"................ open the window. It's very cold outside.", o:["Do","Don't","Isn't","Haven't"], a:1, w:"Don't + مصدر للنهي."},
+   {q:"Never ................ smoking. It's harmful.", o:["tries","try","trying","tried"], a:1, w:"Never + مصدر."},
+   {q:"Don't ................ afraid of cats. They're cute.", o:["being","been","is","be"], a:3, w:"Don't + be (المصدر)."},
+   {q:"................, brainstorm many different solutions.", o:["Finally","To begin with","In conclusion","Lastly"], a:1, w:"البداية: To begin with / First."},
+   {q:"................, build a simple prototype to test.", o:["First","Next","To begin with","At first"], a:1, w:"Next / Then / After that للخطوة التالية."},
+   {q:"Design thinking means caring about people and imagining better ................ .", o:["problems","solutions","mistakes","prototypes"], a:1, w:"solutions = حلول."},
+   {q:"To invent or think of an idea means to ................ .", o:["make sense","come up with","define","improve"], a:1, w:"come up with = يأتي بفكرة."},
+   {q:"In the story, Omar's challenge was to ................ .", o:["make the break time longer","help new students feel welcome","design a new building","teach new students"], a:1, w:"التحدي: مساعدة الطلبة الجداد يحسوا بالترحاب."},
+   {q:"Karim, the new student, felt ................ .", o:["excited","confident","nervous and confused","angry"], a:2, w:"كريم كان مرتبك ومتوتر."},
+   {q:"Good design starts with ................ .", o:["real people and real feelings","stylish objects","drawing pictures","expensive tools"], a:0, w:"الدرس: التصميم الكويس بيبدأ بناس حقيقيين."},
+   {q:"Creativity means the ability to ................ .", o:["make new ideas","follow rules","test models","save time"], a:0, w:"creativity = إنتاج أفكار جديدة."}
+  ]
+};
+const U6 = {
+  id:"u6", num:"الوحدة السادسة", title:"Unit 6: Why Do We Like Stories?", icon:"📖",
+  intro:"الوحدة دي بتتكلم عن القصص: ليه بنحبها، إزاي بتشكل تفكيرنا، عناصر القصة (setting, characters, conflict, solution)، وأنواعها، والكلام المنقول (reported speech).",
+  objectives:["تحدد الأفكار الرئيسية والتفاصيل في نصوص معلوماتية وقصصية","تفهم عناصر القصة: setting, conflict, climax, solution","تعيد سرد القصص باستخدام أدوات الترتيب","تكتب قصة قصيرة بأحداث مرتبة وأزمنة صحيحة","تستخدم الكلام المنقول (reported speech) والمضارع والماضي البسيط"],
+  lessons:[
+   {h:"Lesson 1: The Power of Stories", body:`<p class="en eng-text"><b>Stories Shape Our Thinking</b><br>Reading stories can greatly improve the way we think and understand the world around us. Through stories, we enter the minds of different characters, face their challenges, and see how they respond to difficult situations. This allows us to explore various types of problems — emotional, social, or even moral — without having to go through them ourselves.<br><br>Stories also introduce us to different points of view, cultures, and lifestyles. As we read, we begin to develop <b>empathy</b> and learn that problems can have more than one solution. Seeing how characters solve conflicts or make decisions helps us think about our own lives and think <b>critically</b> about our choices.<br><br>Moreover, stories <b>spark</b> our imagination and make learning more enjoyable. We often remember lessons better when they are part of a story. That's why many of us love reading stories — they entertain us, teach us important life skills, and help us grow mentally and emotionally.</p>
+    <p class="muted">الترجمة: القصص بتحسّن طريقة تفكيرنا: بنعيش تجارب الشخصيات ومشاكلها من غير ما نمر بيها، وبنطور التعاطف (empathy) ونتعلم إن للمشكلة أكتر من حل، وبنفكر بشكل نقدي (critically) في اختياراتنا. القصص كمان بتشعل خيالنا (spark) وبتخلي التعلم ممتع.</p>`},
+   {h:"Lesson 2: The Story That Helped Me", body:`<p class="muted">درس استماع: محادثة بين علي وعمر. علي كان متوتر في مناظرة (debate) بالفصل، لكن قصة قراها عن رجل هادئ ساعدته يفضل هادي ومحترم حتى لما حد اختلف معاه بقوة. عمر اتحمس يقرا هو كمان بعد الكلام. الكلمات المهمة: honestly – unfair – stuck – debate – recommendations.</p>`},
+   {h:"Lesson 3: Elements of a Story — The Clever Fox", body:`<p class="en eng-text"><b>The Clever Fox</b><br>Once upon a time in a faraway forest, there was a clever fox who lived in the forest. One day, he saw a crow with a piece of cheese in her beak. The fox wanted the cheese very much. He smiled and said, "Good morning, beautiful bird!" The crow looked down and listened.<br><br>"Your voice must be as sweet as your looks," the fox continued. "Can you sing a song to help me feel happy?" The crow was happy and sang a song. As soon as she opened her beak, the cheese fell down. The fox quickly caught it and ran away.</p>
+    <p class="muted">عناصر القصة في "الثعلب الماكر": Setting: غابة بعيدة (once upon a time in a faraway forest) — Characters: الثعلب والغراب — Conflict: الثعلب عايز الجبنة اللي في منقار الغراب — Solution: مدح صوت الغراب فغنّت ووقعت الجبنة وأخدها الثعلب.</p>`},
+   {h:"Lesson 4: Story Time — The School Garden Project (Chapter 6)", body:`<p class="muted">آخر فصول قصة حديقة المدرسة: "Looking Forward" — هتلاقيها كاملة في تبويب القصة.</p>`},
+   {h:"Lesson 5: Let's Talk — The Power of Stories", body:`<div class="dia"><b>Sarah:</b> I have asked my teacher why we enjoy stories so much.<br><b>Amal:</b> What did she say?<br><b>Sarah:</b> She says that stories help us see the world from various points of view.<br><b>Amal:</b> That's true. I read that stories often teach a moral or a life lesson.<br><b>Sarah:</b> Yes! My older brother has told me that every good story has conflicts and a clear solution.<br><b>Amal:</b> My friend says that reading stories helps people think more critically about choices and actions.<br><b>Sarah:</b> I agree. One of our classmates has mentioned that stories let us understand someone else's point of view, even if we've never lived like they have.<br><b>Amal:</b> Exactly. Our teacher reminds us that even fun or fictional stories can carry deep messages.</div>
+    <p class="muted">لاحظ استخدام المضارع التام (has asked / has told / has mentioned) في المحادثة. نصيحة: شارك تجاربك الشخصية عشان تخلي النقاش ممتع.</p>`},
+   {h:"Lesson 6: Writing — My Own Story", body:`<p class="en eng-text"><b>The Dog and His Shadow</b><br>One sunny afternoon, a hungry dog was lucky to find a tasty <b>bone</b>. He proudly carried it in his <b>mouth</b>, tail wagging as he was walking across a wooden <b>bridge</b> over a sparkling <b>stream</b>. As he was walking, he looked down into the water and saw another dog in the water carrying a bone in its mouth. The bone seemed bigger. Being <b>greedy</b>, he wanted the other bone. He <b>barked</b> at the dog... and his own bone fell into the water!</p>
+    <p class="muted">نصائح كتابة القصة (110 كلمات): اختار عنوان جذاب، خطط (بداية: المكان والشخصيات / وسط: المشكلة / نهاية: الحل ورسالة)، استخدم أدوات الترتيب (first, then, after that, finally)، لغة بسيطة وواضحة، وراجع الإملاء والقواعد.</p>`}
+  ],
+  vocab:[["moral","عِبرة / أخلاقي"],["empathy","تعاطف: فهم مشاعر الآخرين"],["aware","واعي / مدرك"],["critically","بشكل نقدي: بتفكير عميق"],["spark","يشعّل / يثير"],["various","متنوع / مختلف"],["respond","يستجيب / يرد"],["calm","هادئ"],["honestly","بصراحة / بأمانة"],["unfair","غير عادل"],["stuck","عالق / محاصر"],["debate","مناظرة / نقاش"],["recommendations","توصيات / اقتراحات"],["fiction","خيالي: قصص من نسج الخيال"],["non-fiction","واقعي: قصص حقيقية"],["folk stories","قصص شعبية تقليدية فيها عبرة"],["adventure stories","قصص مغامرات"],["comic stories","قصص كوميدية مضحكة"],["historical stories","قصص تاريخية مبنية على أحداث حقيقية"],["fables","خرافات: حكايات قصيرة فيها عبرة وغالبًا حيوانات بتتكلم"],["setting","مكان وزمان القصة"],["characters","شخصيات القصة"],["conflict","الصراع / المشكلة في القصة"],["solution","الحل: إزاي المشكلة انتهت"],["climax","ذروة الأحداث"],["greedy","طماع"],["stream","جدول ماء صغير"],["bark","ينبح (للكلب)"],["bone","عظمة"],["bridge","كوبري / جسر"]],
+  grammar:[
+   {h:"الكلام المنقول Reported Speech", rules:[
+     ["التعريف","بننقل كلام شخص من غير ما نقتبس كلامه بالظبط: Direct: She said, 'I love reading stories.' → Reported: She said that she loved reading stories."],
+     ["تغيير الضمائر","الضمير بيتغير حسب المتكلم: 'I am happy' → He said that he was happy."],
+     ["المضارع → ماضي","I play tennis → He said that he played tennis."],
+     ["will → would","Sara said, 'I will visit my grandmother tomorrow.' → Sara said that she would visit her grandmother the following day."],
+     ["can → could","Malak said, 'I can help you.' → Malak said that she could help me."],
+     ["تعبيرات الزمن","today → that day | yesterday → the day before / the previous day | tomorrow → the following day / the day after | now → then | here → there"]]},
+   {h:"أنواع القصص Types of Stories", rules:[
+     ["Fiction","قصص خيالية بشخصيات متخيلة"],
+     ["Non-fiction","قصص حقيقية مبنية على أحداث وشخصيات واقعية"],
+     ["Folk stories","قصص شعبية تقليدية فيها عِبر"],
+     ["Adventure stories","رحلات مثيرة لشخصيات شجاعة"],
+     ["Comic stories","قصص مضحكة مليانة هزار"],
+     ["Historical stories","مبنية على أحداث حقيقية من الماضي"],
+     ["Fables","حكايات قصيرة بتعلم عبرة، غالبًا حيوانات بتتكلم"]]},
+   {h:"عناصر القصة Story Elements", rules:[
+     ["Setting","أين ومتى تحدث القصة"],
+     ["Characters","الأشخاص أو الحيوانات في القصة"],
+     ["Conflict","المشكلة / الصراع"],
+     ["Solution","إزاي المشكلة اتحلت"]]}
+  ],
+  drills:[
+   {q:"Omar said that you ................ really calm during the class debate. (look)", o:["look","looked","looking","looks"], a:1, w:"في الكلام المنقول: المضارع → ماضي (looked)."},
+   {q:"Sara said, 'I will visit my grandmother tomorrow.' → Sara said that she ................ visit her grandmother ................ .", o:["will - tomorrow","would - the following day","can - that day","would - yesterday"], a:1, w:"will → would و tomorrow → the following day."},
+   {q:"'I played football yesterday', said Omar. → Omar said that he had played football ................ .", o:["yesterday","today","the day before","now"], a:2, w:"yesterday → the day before / the previous day."},
+   {q:"Malak said, 'I can help you with your project.' → Malak said that she ................ help me.", o:["can","could","will","must"], a:1, w:"can → could."},
+   {q:"Where and when the story happens is the ................ .", o:["conflict","setting","climax","solution"], a:1, w:"setting = مكان وزمان القصة."},
+   {q:"The problem in the story is the ................ .", o:["setting","characters","conflict","moral"], a:2, w:"conflict = الصراع / المشكلة."},
+   {q:"Short tales that teach a moral, often with talking animals, are ................ .", o:["comic stories","fables","non-fiction","adventure stories"], a:1, w:"fables = خرافات فيها عبرة."},
+   {q:"In 'The Clever Fox', the fox got the cheese when the crow ................ .", o:["flew away","opened her beak and sang","dropped it","slept"], a:1, w:"الغراب غنّت فوقعت الجبنة."},
+   {q:"Stories help us develop ................, so we understand how others feel.", o:["empathy","debate","conflict","solutions"], a:0, w:"empathy = التعاطف."},
+   {q:"To start or cause something to happen means to ................ .", o:["respond","spark","face","explore"], a:1, w:"spark = يشعّل / يثير."},
+   {q:"'We are going to the park today', said my friend. → My friend said that they were going to the park ................ .", o:["today","tomorrow","that day","now"], a:2, w:"today → that day."},
+   {q:"Ali stayed calm during the debate because of ................ .", o:["his teacher's advice","a story he read","his friend's support","practicing at home"], a:1, w:"قصة قراها عن رجل هادئ ساعدته."}
+  ]
+};
+const STORY = {
+  id:"story", num:"القصة كاملة", title:"The School Garden Project", icon:"🌱",
+  intro:"قصة المنهج كاملة (٦ فصول): زينة، طالبة جديدة في مدرسة إعدادية، عندها فكرة تحويل ساحة المدرسة الفاضية لحديقة. رحلة عن القيادة والعمل الجماعي والإصرار. اقرا كل فصل بالإنجليزي، وبعده الترجمة والكلمات المهمة والأسئلة.",
+  chapters:[
+   {t:"Chapter 1: A New Challenge", text:`Zeina was a new student at a preparatory school. She was always curious and liked to notice everything around her. On her first day, she looked around the school playground. It was large but empty and gray. The ground was all concrete, and there were just a few old benches. Students threw their trash on the ground, and no one seemed to care.<br><br>"This place could be so much better," Zeina thought. She had an idea, but she didn't know if anyone would listen to a new student.<br><br>At lunch, she sat with her new friend Nancy, who was kind and always honest about how she felt. "I don't like this area," Nancy said. "It's a little depressing."<br><br>"What if we changed it?" Zeina asked. "What if we planted a garden?"<br><br>Nancy looked surprised. "A garden? Do you know how to grow plants?"<br><br>"Not really," Zeina said, showing honesty. "But I want to learn. We could learn together."<br><br>The idea stayed in Zeina's mind all day. She imagined students eating lunch among flowers, plants, and maybe even vegetables. She imagined students being proud of the place. She knew the idea wasn't easy. It would need time, hard work, help, and even money maybe. But something inside her said it was worth it. Maybe, just maybe, this garden could be more than just a place. It could be a way to bring the school together.`,
+    ar:"زينة طالبة جديدة لاحظت إن ساحة المدرسة فاضية ورمادية والطلبة بيرموا زبالة فيها. اقترحت على صاحبتها نانسي فكرة زراعة حديقة. نانسي اتفاجئت، لكن زينة قالت بصراحة إنها مش بتعرف تزرع بس عايزة تتعلم. الفكرة محتاجة وقت ومجهود وفلوس، بس زينة حاسة إنها تستاهل — ممكن الحديقة تجمع المدرسة كلها.",
+    vocab:[["worth","يستحق (الوقت أو المجهود أو الفلوس)"],["proud","فخور بالنجاح"],["depressing","مُحبط: حاجة تخليك حزين"],["honest","صادق: دايمًا بيقول الحقيقة"],["curious","فضولي"],["trash","زبالة / قمامة"],["concrete","خرسانة"],["benches","مقاعد"]],
+    qs:[
+     {q:"Why did Zeina feel sad when she saw the playground?", o:["It was large","It was empty and gray","It had many flowers","It was noisy"], a:1, w:"الساحة كانت فاضية ورمادية."},
+     {q:"What idea did Zeina have?", o:["To paint the walls","To plant a garden","To buy new benches","To clean the trash alone"], a:1, w:"فكرتها كانت زراعة حديقة."},
+     {q:"Why wasn't Zeina sure anyone would listen to her?", o:["She was shy","She was a new student","She had no money","Nancy disagreed"], a:1, w:"لأنها طالبة جديدة."},
+     {q:"How did Zeina show honesty?", o:["She said she knew how to grow plants","She said she didn't really know but wanted to learn","She hid her idea","She laughed at Nancy"], a:1, w:"قالت بصراحة إنها مش بتعرف تزرع لكن عايزة تتعلم."}
+    ]},
+   {t:"Chapter 2: Teamwork", text:`Zeina decided to take responsibility for her idea. She researched school gardens online and wrote a simple proposal. She explained both the good and the difficult sides. The next week, she showed courage by speaking at the student council meeting. Her hands were shaking, but she believed in her plan.<br><br>"I want to create a garden behind our school," she said. "It would be a beautiful place to eat lunch, and we could grow vegetables for the cafeteria. But I need help."<br><br>Some students laughed. "You're just a new student," one said. "Why should we listen to you?" Zeina felt hurt, but she ignored the comment. "This is my school too. Everyone deserves a nice place to learn and enjoy breaks."<br><br>Ms. Hoda, the biology teacher, liked Zeina's determination. She helped Zeina speak to different students. Zeina soon found that many students had special talents: Nancy was good with tools, Noha loved painting, Amal was strong, and Sarah was very organized.<br><br>Zeina helped everyone feel confident about their talents. The garden was no longer just her idea — it became their shared project.`,
+    ar:"زينة بحثت عن حدائق المدارس أونلاين وكتبت اقتراح بسيط (proposal) وقالته في اجتماع مجلس الطلبة بشجاعة رغم إن إيديها كانت بترتجف. بعض الطلبة ضحكوا عليها، لكنها تجاهلتهم. المدرّسة هودا أعجبها إصرار زينة وساعدتها. زينة اكتشفت مواهب الطلبة: نانسي شاطرة بالعدة، نهى بتحب الرسم، أمل قوية، وسارة منظمة — والحديقة بقت مشروعهم المشترك.",
+    vocab:[["research","يبحث عن معلومات"],["proposal","اقتراح / خطة مقدمة للآخرين"],["courage","شجاعة"],["determination","إصرار وعزيمة"],["talent","موهبة"],["shared","مشترك"],["deserve","يستحق"],["student council","مجلس الطلبة"],["confident","واثق"]],
+    qs:[
+     {q:"How did Zeina prepare to share her idea?", o:["She asked for money","She researched online and wrote a proposal","She painted the playground","She talked to the headmaster"], a:1, w:"بحثت أونلاين وكتبت اقتراح."},
+     {q:"What happened at the student council meeting?", o:["Everyone agreed immediately","Some students laughed at her","Ms. Hoda stopped her","Zeina cried"], a:1, w:"بعض الطلبة ضحكوا عليها."},
+     {q:"How did Zeina react when students laughed?", o:["She gave up","She shouted at them","She felt hurt but ignored the comment","She left the school"], a:2, w:"اتجرحت لكن تجاهلت التعليق."},
+     {q:"What role did Ms. Hoda play?", o:["She liked Zeina's determination and helped her","She was against the idea","She gave them money","She planted the garden"], a:0, w:"أعجبها إصرار زينة وساعدتها تتكلم مع الطلبة."}
+    ]},
+   {t:"Chapter 3: Facing Problems with Determination", text:`The project started, but it wasn't easy. First, they needed money to buy seeds, tools, and soil. Zeina showed initiative by asking the local community for donations. She was always honest about how the money would be used.<br><br>"I understand you're frustrated," she said kindly. "But we're doing something good for the school. We can't stop now."<br><br>Zeina felt disappointed, too. But instead of giving up, she showed determination. The team worked together to solve the problems. They decided to change their plan. They researched which plants grow best in their climate and how to protect them from too much rain.<br><br>They also built a better watering system and learned how to care for different kinds of plants. Slowly, the garden started to look better again. The team felt proud because they had solved the problems together.`,
+    ar:"المشروع واجه مشاكل: محتاجين فلوس للبذور والعدة والتربة. زينة أخدت المبادرة (initiative) وطلبت تبرعات من المجتمع المحلي بصدق. لما الفريق ات frustrate، شجعتهم بدل ما تستسلم. غيّروا خطتهم: بحثوا عن أنسب النباتات لمناخهم وحموها من المطر وبنوا نظام ري أحسن. ببطء الحديقة رجعت تحلى، والفريق افتخر إنهم حلوا المشاكل مع بعض.",
+    vocab:[["initiative","مبادرة: التصرف بدون انتظار الآخرين"],["donations","تبرعات: فلوس أو هدايا لمساعدة مشروع"],["quit","يستسلم / يتوقف لأنه صعب"],["climate","مناخ: الطقس المعتاد في مكان"],["disappointed","خائب الأمل"],["frustrated","محبط"],["soil","تربة"],["seeds","بذور"]],
+    qs:[
+     {q:"What was the first problem the project faced?", o:["No students helped","They needed money for seeds, tools and soil","It rained too much","The garden was too small"], a:1, w:"كانوا محتاجين فلوس للبذور والعدة والتربة."},
+     {q:"How did Zeina show initiative?", o:["She asked the local community for donations","She bought everything herself","She complained","She waited for help"], a:0, w:"طلبت تبرعات من المجتمع المحلي."},
+     {q:"What did the team do when some members wanted to quit?", o:["Zeina encouraged them to go on","They all stopped","They blamed each other","They asked Ms. Hoda to decide"], a:0, w:"زينة شجعتهم يكملوا."},
+     {q:"How did they protect the plants from too much rain?", o:["They built a better watering system and researched the climate","They moved the garden inside","They used umbrellas","They stopped planting"], a:0, w:"بحثوا عن المناخ وبنوا نظام ري أحسن."}
+    ]},
+   {t:"Chapter 4: Growing Success", text:`After three months of hard work, the garden finally looked amazing. Students started eating lunch outside, surrounded by fresh tomatoes, lettuce, and colorful flowers. The cafeteria began using some of the garden vegetables, which made everyone feel proud.<br><br>Zeina learned something new about being a leader. It didn't mean she always had the answers. It meant being responsible for both the successes and the mistakes. When some plants didn't grow well, Zeina didn't blame anyone. Instead, she worked with the team to find solutions.<br><br>The students also learned about global responsibility. They used eco-friendly methods: no harmful chemicals, only natural fertilizers. This also helped the soil and reduced trash.<br><br>Students from other classes started visiting the garden. Some asked how they could help. Others just wanted to enjoy the beautiful garden. The garden had changed the school — and it had changed the students. They were no longer just classmates. They were a team with a shared purpose.`,
+    ar:"بعد ٣ شهور شغل، الحديقة بقت تحفة: الطلبة بياكلوا فيها والكافيتيريا بتستخدم خضارها. زينة اتعلمت إن القيادة مش معناها تعرف كل حاجة، لكن تكون مسؤول عن النجاح والأخطاء — لما نباتات ما نبتتش، ما لامتش حد واشتغلت مع الفريق على الحل. كمان استخدموا طرق صديقة للبيئة بدون كيماويات ضارة. الحديقة غيرت المدرسة والطلبة: بقوا فريق واحد بهدف مشترك.",
+    vocab:[["leader","قائد: يقود مجموعة"],["eco-friendly","صديق للبيئة"],["global responsibility","مسؤولية عالمية تجاه الأرض والأجيال القادمة"],["blame","يلوم"],["natural fertilizers","أسمدة طبيعية"],["responsible","مسؤول"],["purpose","هدف"],["lettuce","خس"]],
+    qs:[
+     {q:"What positive changes happened in the garden after three months?", o:["Students ate lunch outside and the cafeteria used its vegetables","The garden was removed","No one visited it","The plants died"], a:0, w:"الطلبة بقوا بياكلوا فيها والكافيتيريا بتستخدم خضارها."},
+     {q:"What did Zeina learn about being a leader?", o:["Leaders always have the answers","Being responsible for successes and mistakes","Blaming others for problems","Working alone"], a:1, w:"القيادة تعني المسؤولية عن النجاح والأخطاء."},
+     {q:"How did the students help the environment?", o:["They used eco-friendly methods and natural fertilizers","They used harmful chemicals","They burned the trash","They bought plastic tools"], a:0, w:"استخدموا طرق صديقة للبيئة وأسمدة طبيعية."},
+     {q:"When some plants didn't grow well, Zeina ................ .", o:["blamed the team","worked with the team to find solutions","gave up","cried"], a:1, w:"ما لامتش حد واشتغلت مع الفريق على الحلول."}
+    ]},
+   {t:"Chapter 5: The Impact of Growth", text:`At the end of the school year, Zeina looked around the garden and smiled. It started with just an idea. Now it was a real space — full of green plants, colors, and life. But the biggest change wasn't in the garden. It was in the students.<br><br>Students were now more careful with the school. They threw less trash on the ground and showed more respect for the environment.<br><br>Nancy discovered a love for growing food and wanted to study agriculture. Noha's signs and drawings made the garden beautiful and inspired others to add art around the school. Amal, who had almost quit, became one of the most dedicated gardeners. She even came early to water the plants.<br><br>Zeina realized something important: being honest with others — and with yourself — helps people trust you. She had always talked about her limits and didn't pretend to be perfect. That made her a better leader.<br><br>The garden project had changed the way people treated their school and each other. It had helped students grow — not just as learners, but as people.`,
+    ar:"في آخر السنة، الحديقة بقت مكان حقيقي مليان حياة — لكن التغيير الأكبر كان في الطلبة نفسهم: بقوا أحسن مع المدرسة والبيئة. نانسي حبت الزراعة وعايزة تدرسها. رسومات نهى جملت المدرسة. أمل اللي كانت هتستسلم بقت من أكثر البستانيين إخلاصًا. زينة أدركت إن الصدق مع الناس ومع نفسك بيخلي الناس تثق فيك. المشروع غيّر الناس مش بس كطلبة، لكن كبشر.",
+    vocab:[["impact","تأثير"],["agriculture","زراعة (كعلم)"],["inspire","يلهم"],["dedicated","مخلص / مكرّس"],["realize","يدرك"],["trust","يثق"],["limits","حدود"],["pretend","يتظاهر"],["respect","احترام"]],
+    qs:[
+     {q:"What was the biggest change at the end of the school year?", o:["The garden itself","The students","The weather","The school building"], a:1, w:"أكبر تغيير كان في الطلبة مش في الحديقة."},
+     {q:"Nancy discovered a love for growing food and wanted to study ................ .", o:["industry","agriculture","trade","design"], a:1, w:"agriculture = الزراعة."},
+     {q:"Amal, who had almost quit, became ................ .", o:["a lazy student","one of the most dedicated gardeners","the school head","angry"], a:1, w:"بقت من أكثر البستانيين إخلاصًا."},
+     {q:"What did Zeina realize about honesty?", o:["It makes people trust you","It is not important","It makes you perfect","It is a weakness"], a:0, w:"الصدق بيخلي الناس تثق فيك."}
+    ]},
+   {t:"Chapter 6: Looking Forward", text:`The next year, Zeina was chosen president of the student council. She learned a lot from the garden project, especially about being a real leader. It didn't mean doing everything alone. It meant helping others and being honest when things were hard.<br><br>Now, her ambition was bigger than just a garden. She wanted to help students believe they could change their school — and maybe the world. "Everyone has something special to offer," she told new students. "When we work together with respect and determination, we can solve any problem."<br><br>The garden continued to grow. Students added more plants, painted benches, and created quiet spaces for reading. It became a symbol of what students could do together.<br><br>Zeina had learned that growth doesn't happen only in plants. It also happens in people — especially when they show courage to try something new and strength when things go wrong. She knew she still had more to learn. But she also knew something very important: small ideas can lead to big changes — when people believe in them.`,
+    ar:"السنة الجديدة زينة اتختارت رئيسة مجلس الطلبة. اتعلمت إن القائد الحقيقي مش بيعمل كل حاجة لوحده، لكن بيساعد الناس وبيتحلى بالصدق في الصعاب. طموحها بقى أكبر من حديقة: عايزة الطلبة يؤمنوا إنهم يقدروا يغيروا المدرسة وربما العالم. الحديقة بقت رمز لقدرة الطلبة لما يشتغلوا مع بعض. الدرس الأهم: الأفكار الصغيرة ممكن تعمل تغييرات كبيرة لما الناس تؤمن بيها.",
+    vocab:[["ambition","طموح: رغبة قوية في تحقيق شيء كبير"],["special","مميز / مختلف بطريقة قيّمة"],["symbol","رمز"],["courage","شجاعة لتجربة شيء جديد أو مخيف"],["strength","قوة"],["offer","يقدّم"],["president","رئيس"],["belief","إيمان / اعتقاد"]],
+    qs:[
+     {q:"What new role did Zeina take on at school?", o:["Biology teacher","President of the student council","Head gardener","School principal"], a:1, w:"اتختارت رئيسة مجلس الطلبة."},
+     {q:"How did Zeina describe 'real' leadership?", o:["Doing everything alone","Helping others and being honest when things are hard","Having all the answers","Giving orders"], a:1, w:"مساعدة الآخرين والصدق في الأوقات الصعبة."},
+     {q:"The garden became a ................ of what students could do together.", o:["problem","symbol","game","photo"], a:1, w:"symbol = رمز."},
+     {q:"Small ideas can lead to big changes when ................ .", o:["people believe in them","there is a lot of money","teachers do the work","the weather is good"], a:0, w:"لما الناس تؤمن بيها."}
+    ]}
+  ]
+};
+const EXAMS = [
+ {id:"e4a", title:"امتحان الوحدة 4 (نموذج 1)", qs:[
+  {q:"You ................ follow safety rules online.", o:["must","mustn't","can't","don't"], a:0},
+  {q:"You ................ lie about your identity online. It's prohibited.", o:["must","can","mustn't","should"], a:2},
+  {q:"................ he is tired, he finished his homework. (Even though / Because / So / But)", o:["Because","Even though","So","And"], a:1},
+  {q:"I like pizza, ................ my brother likes pasta.", o:["so","because","while","and"], a:2},
+  {q:"Turn the lights ................ when you don't need them.", o:["on","off","up","in"], a:1},
+  {q:"Jury keeps her phone ................ when she is studying.", o:["on","away","in","up"], a:1},
+  {q:"Something helpful for learning or work is ................ .", o:["useless","useful","harmful","stressful"], a:1},
+  {q:"A person who knows a lot about something is an ................ .", o:["expert","amateur","athlete","artist"], a:0},
+  {q:"The Egyptians are ................ of their glorious past.", o:["ashamed","proud","afraid","tired"], a:1},
+  {q:"Students ................ come to school on time. It's an obligation.", o:["must","mustn't","can't","shouldn't"], a:0}
+ ]},
+ {id:"e4b", title:"امتحان الوحدة 4 (نموذج 2)", qs:[
+  {q:"Excuse me. Can I use your eraser? - Of course, you ................ use it.", o:["can't","can","mustn't","shouldn't"], a:1},
+  {q:"You shouldn't ................ noise in class.", o:["make","making","makes","made"], a:0},
+  {q:"On one hand, studying online is easy. ................, it can be hard to focus at home.", o:["On the other hand","In conclusion","Finally","First"], a:0},
+  {q:"My eyes started to hurt, ................ I have to spend less time on screens.", o:["because","so","but","although"], a:1},
+  {q:"Too much ................ time can affect sleep and mood.", o:["screen","study","sleep","play"], a:0},
+  {q:"Staying ................ during class helps us learn more.", o:["distracted","focused","tired","noisy"], a:1},
+  {q:"Young people are the ................ of Egypt.", o:["past","future","present","problem"], a:1},
+  {q:"Sama faces problems and ................ solutions.", o:["finds","solves","creates","loses"], a:0},
+  {q:"Caring for the Earth and future generations is ................ .", o:["global responsibility","blame","entertainment","stress"], a:0},
+  {q:"Leadership means being ................ for both successes and mistakes.", o:["sorry","responsible","famous","late"], a:1}
+ ]},
+ {id:"e5a", title:"امتحان الوحدة 5 (نموذج 1)", qs:[
+  {q:"................ hesitate. Trust your abilities.", o:["Aren't","Doesn't","Isn't","Don't"], a:3},
+  {q:"................ your time and effort. (Save / Saving / To save / Saves)", o:["Saving","To save","Saves","Save"], a:3},
+  {q:"First, define the problem. ................, brainstorm many solutions.", o:["Finally","Next","To begin with","Lastly"], a:1},
+  {q:"Please, ................ your prototypes. (modify / to modify / modifying / modified)", o:["to modify","modifying","modify","modified"], a:2},
+  {q:"A way of looking at something is a point of ................ .", o:["view","sight","look","see"], a:0},
+  {q:"A list of planned activities is a ................ .", o:["schedule","prototype","solution","sprint"], a:0},
+  {q:"Brainstorming means ................ many ideas.", o:["testing","coming up with","judging","copying"], a:1},
+  {q:"A ................ is a process of solving complex problems quickly.", o:["sprint","walk","sleep","game"], a:0},
+  {q:"................ waste your time. (a powerful form of prohibition)", o:["Don't","Never","Not","Doesn't"], a:1},
+  {q:"My grandpa ................ aged 82.", o:["die","dies","dying","died"], a:3}
+ ]},
+ {id:"e5b", title:"امتحان الوحدة 5 (نموذج 2)", qs:[
+  {q:"To clearly state the problem you want to solve means to ................ it.", o:["define","test","build","draw"], a:0},
+  {q:"Ali's solutions were ................ . He could solve the problem.", o:["crazy","practical","impossible","stylish"], a:1},
+  {q:"In my point of ................, Egypt is the best.", o:["view","side","idea","look"], a:0},
+  {q:"The story of Omar: 'Good design starts with ................ .'", o:["money","real people and real feelings","computers","famous designers"], a:1},
+  {q:"If the prototype doesn't work, you should ................ .", o:["give up","try again till it gets better","blame the users","stop designing"], a:1},
+  {q:"Dessert is bad for me. Please, ................ offer me any. (never / ever / always / don't)", o:["ever","always","never","don't"], a:2},
+  {q:"Eman, ................ carefully to what I say. (listens / listen / listening / listened)", o:["listens","listen","listening","listened"], a:1},
+  {q:"A 'Welcome Buddy' plan was created to help ................ students.", o:["new","old","lazy","smart"], a:0},
+  {q:"Omar watched Karim ................ to understand his feelings.", o:["quickly","closely","lazily","angrily"], a:1},
+  {q:"A series of steps taken to achieve something is a ................ .", o:["process","sprint","idea","view"], a:0}
+ ]},
+ {id:"e6a", title:"امتحان الوحدة 6 (نموذج 1)", qs:[
+  {q:"She said, 'I love reading stories.' → She said that she ................ reading stories.", o:["loves","loved","loving","love"], a:1},
+  {q:"Ayman said Rodayna ................ go shopping.", o:["can","could","will","must"], a:1},
+  {q:"Hana said that she ................ science then.", o:["is studying","studies","was studying","study"], a:2},
+  {q:"The story ................ his interest in studying history. (sparked / responded / faced / explored)", o:["responded","faced","sparked","explored"], a:2},
+  {q:"Young people should be ................ of how technology is important.", o:["unaware","aware","afraid","proud"], a:1},
+  {q:"A story made up with imaginary characters is ................ .", o:["non-fiction","fiction","historical","folk"], a:1},
+  {q:"True stories based on real events are ................ .", o:["fiction","fables","non-fiction","comic"], a:2},
+  {q:"Once upon a time, there ................ a brave knight.", o:["is","was","were","are"], a:1},
+  {q:"One day, he ................ a dragon flying over the hills.", o:["sees","see","saw","seen"], a:2},
+  {q:"My dad advised me to avoid ................ with my classmates.", o:["conflicts","solutions","stories","lessons"], a:0}
+ ]},
+ {id:"e6b", title:"امتحان الوحدة 6 (نموذج 2)", qs:[
+  {q:"My friend said, 'We are going to the park today.' → My friend said they were going to the park ................ .", o:["today","that day","tomorrow","yesterday"], a:1},
+  {q:"The students said they ................ go on a journey to Dahab. (past form)", o:["will","would","can","must"], a:1},
+  {q:"In 'The Clever Fox', the conflict was that ................ .", o:["the crow was lost","the fox wanted the crow's cheese","the forest was far","the cheese was big"], a:1},
+  {q:"Stories teach us important morals like honesty and ................ .", o:["fear","courage","anger","laziness"], a:1},
+  {q:"Reading stories helps people think more ................ about choices.", o:["critically","sadly","quickly","slowly"], a:0},
+  {q:"The hungry dog was being ................, so he wanted the other dog's bone.", o:["kind","greedy","happy","clever"], a:1},
+  {q:"I called Salma, but she ................ nervously.", o:["responds","responded","responding","respond"], a:1},
+  {q:"A good story has conflicts and a clear ................ .", o:["problem","setting","solution","climax"], a:2},
+  {q:"To retell a story, use sequence words like First, Next, Then, After that and ................ .", o:["Yesterday","Finally","Suddenly","Quickly"], a:1},
+  {q:"'I can help you, mom', said Ahmed. → Ahmed said that ................ could help his mom.", o:["I","he","she","they"], a:1}
+ ]},
+ {id:"es", title:"امتحان القصة: The School Garden Project", qs:[
+  {q:"Zeina's idea was to ................ behind the school.", o:["build a playground","plant a garden","paint the walls","open a cafeteria"], a:1},
+  {q:"Zeina was honest when she said she ................ know how to grow plants.", o:["really","didn't","wanted to","could"], a:1},
+  {q:"At the student council meeting, Zeina showed ................ although her hands were shaking.", o:["fear","courage","weakness","sadness"], a:1},
+  {q:"Ms. Hoda helped Zeina because she liked her ................ .", o:["money","garden","determination","tools"], a:2},
+  {q:"The team got money by asking the local community for ................ .", o:["seeds","soil","donations","tools"], a:2},
+  {q:"When plants didn't grow well, Zeina didn't ................ anyone.", o:["help","blame","water","see"], a:1},
+  {q:"The students used only natural fertilizers to be ................ .", o:["eco-friendly","fast","cheap","famous"], a:0},
+  {q:"Nancy wanted to study ................ after discovering her love for growing food.", o:["art","agriculture","biology","history"], a:1},
+  {q:"The next year, Zeina was chosen ................ of the student council.", o:["member","secretary","president","teacher"], a:2},
+  {q:"The main lesson of the story: ................ can lead to big changes.", o:["Big money","Small ideas","Famous people","Long holidays"], a:1}
+ ]}
+];
+// ===== engine =====
+const UNITS=[U4,U5,U6];
+const LS="eng3prep_v1";
+let state=JSON.parse(localStorage.getItem(LS)||"{}"); // {quizId:{qIdx:chosenIdx}}
+function save(){localStorage.setItem(LS,JSON.stringify(state));}
+function esc(s){return s;}
+function nav(){
+  const items=[["home","🏠 الرئيسية"],...UNITS.map(u=>[u.id,u.icon+" "+u.num]),["story",STORY.icon+" "+STORY.num],["exams","📝 الامتحانات"]];
+  document.getElementById("nav").innerHTML=items.map(([id,t],i)=>`<button data-t="${id}" class="${i===0?'active':''}" onclick="show('${id}')">${t}</button>`).join("");
+}
+function show(id){
+  document.querySelectorAll("nav button").forEach(b=>b.classList.toggle("active",b.dataset.t===id));
+  document.querySelectorAll("main section").forEach(s=>s.classList.toggle("active",s.id==="sec-"+id));
+  window.scrollTo({top:0});
+}
+function answered(qid){return Object.keys(state[qid]||{}).length;}
+function total(qs){return qs.length;}
+function correctCount(qid,qs){let c=0;qs.forEach((q,i)=>{if((state[qid]||{})[i]===q.a)c++;});return c;}
+function quizHTML(qid,qs){
+  return `<div id="${qid}">`+qs.map((q,i)=>{
+    const st=(state[qid]||{})[i];
+    const doneCls=st!==undefined?"done":"";
+    const opts=q.o.map((o,j)=>{
+      let cls="opt";
+      if(st!==undefined){ if(j===q.a)cls+=" correct"; else if(j===st)cls+=" wrong"; }
+      return `<span class="${cls}" onclick="answer('${qid}',${i},${j})">${String.fromCharCode(97+j)}. ${esc(o)}</span>`;
+    }).join("");
+    return `<div class="q ${doneCls}"><div class="qtext en">${i+1}. ${esc(q.q)}</div>${opts}${q.w?`<div class="fb">💡 ${esc(q.w)}</div>`:""}</div>`;
+  }).join("")+`<div class="score" id="${qid}-score" ${answered(qid)===qs.length?'style="display:block"':""}>نتيجتك: <b>${correctCount(qid,qs)} / ${qs.length}</b> ${correctCount(qid,qs)===qs.length?"🎉 ممتاز!":correctCount(qid,qs)>=qs.length/2?"👍 كويس، راجع الغلط":"📚 راجع الدرس وحاول تاني"}</div>
+  <div style="text-align:center;margin-top:8px"><button class="btn" style="background:var(--card2);border:1px solid var(--border)" onclick="resetQuiz('${qid}',${qs.length})">🔄 ابدأ من جديد</button></div></div>`;
+}
+function answer(qid,i,j){
+  const qs=getQs(qid);
+  state[qid]=state[qid]||{};
+  if(state[qid][i]!==undefined)return;
+  state[qid][i]=j;save();
+  const wrap=document.getElementById(qid);
+  wrap.outerHTML=quizHTML(qid,qs);
+  refreshProgress();
+}
+function resetQuiz(qid,len){delete state[qid];save();document.getElementById(qid).outerHTML=quizHTML(qid,getQs(qid));refreshProgress();}
+function getQs(qid){
+  if(qid.startsWith("drill-")){return UNITS.find(u=>"drill-"+u.id===qid).drills;}
+  if(qid.startsWith("storyq-")){return STORY.chapters[+qid.split("-")[1]].qs;}
+  return EXAMS.find(e=>e.id===qid).qs;
+}
+function unitSection(u){
+  return `<section id="sec-${u.id}">
+   <div class="card"><h2>${u.icon} ${u.title}</h2><p>${u.intro}</p>
+   <h3>🎯 أهداف الوحدة</h3><ul>${u.objectives.map(o=>`<li>${o}</li>`).join("")}</ul></div>
+   <div class="card"><h2>📚 الدروس</h2>${u.lessons.map(l=>`<div class="chapter"><h3>${l.h}</h3>${l.body}</div>`).join("")}</div>
+   <div class="card"><h2>📖 الكلمات المهمة</h2><table><tr><th>الكلمة</th><th>المعنى</th></tr>${u.vocab.map(v=>`<tr><td class="en"><b>${v[0]}</b></td><td>${v[1]}</td></tr>`).join("")}</table></div>
+   <div class="card"><h2>✏️ القواعد</h2>${u.grammar.map(g=>`<h3>${g.h}</h3>${g.rules.map(r=>`<div class="rule"><span class="frm en">${r[0]}</span><div class="ex">${r[1]}</div></div>`).join("")}`).join("")}</div>
+   <div class="card"><h2>🧠 تدريب الوحدة <span class="muted" id="prog-drill-${u.id}"></span></h2>${quizHTML("drill-"+u.id,u.drills)}</div>
+  </section>`;
+}
+function storySection(){
+  return `<section id="sec-story">
+   <div class="card"><h2>${STORY.icon} ${STORY.title}</h2><p>${STORY.intro}</p></div>
+   ${STORY.chapters.map((c,ci)=>`<div class="card"><div class="chapter" style="border:0;padding:0;margin:0"><h3>${c.t}</h3>
+    <div class="eng-text">${c.text}</div>
+    <h3>الترجمة والشرح</h3><p class="muted" style="font-size:.95rem;color:var(--text)">${c.ar}</p>
+    <h3>كلمات الفصل</h3><table><tr><th>الكلمة</th><th>المعنى</th></tr>${c.vocab.map(v=>`<tr><td class="en"><b>${v[0]}</b></td><td>${v[1]}</td></tr>`).join("")}</table>
+    <h3>أسئلة على الفصل</h3>${quizHTML("storyq-"+ci,c.qs)}
+   </div></div>`).join("")}
+  </section>`;
+}
+function examsSection(){
+  return `<section id="sec-exams">
+   <div class="card"><h2>📝 الامتحانات</h2><p>امتحانات تفاعلية على الوحدات 4 و5 و6 والقصة. الإجابة بتتصحح فورًا ونتيجتك بتتحفظ على جهازك.</p></div>
+   ${EXAMS.map(e=>`<div class="card"><h2>${e.title} <span class="muted" id="prog-${e.id}"></span></h2>${quizHTML(e.id,e.qs)}</div>`).join("")}
+  </section>`;
+}
+function homeSection(){
+  const allQ=[["home",0]];
+  let done=0,tot=0;
+  const prog=[];
+  UNITS.forEach(u=>{const qid="drill-"+u.id;done+=answered(qid);tot+=u.drills.length;prog.push([u.icon+" "+u.num+" - التدريب",answered(qid),u.drills.length]);});
+  STORY.chapters.forEach((c,ci)=>{const qid="storyq-"+ci;done+=answered(qid);tot+=c.qs.length;prog.push(["🌱 "+c.t,answered(qid),c.qs.length]);});
+  EXAMS.forEach(e=>{done+=answered(e.id);tot+=e.qs.length;prog.push(["📝 "+e.title,answered(e.id),e.qs.length]);});
+  const pct=tot?Math.round(done/tot*100):0;
+  return `<section id="sec-home" class="active">
+   <div class="card hero"><h2>أهلًا يا بطل! 💪</h2>
+    <p>ده موقعك لمراجعة الإنجليزي لتالتة إعدادي — الترم الأول.<br>شرح كامل للوحدات 4 و5 و6، القواعد، والقصة كاملة، وامتحانات تفاعلية بالتصحيح الفوري.</p>
+    <div class="progress-wrap"><div class="progress-bar" id="homebar" style="width:${pct}%"></div></div>
+    <p class="muted">تقدمك الكلي: <b id="homepct">${pct}%</b> (${done} من ${tot} سؤال)</p>
+    <div class="grid">
+     ${UNITS.map(u=>`<div class="card" onclick="show('${u.id}')"><h3>${u.icon}</h3><p><b>${u.num}</b><br>${u.title.split(":")[1]}</p></div>`).join("")}
+     <div class="card" onclick="show('story')"><h3>${STORY.icon}</h3><p><b>القصة كاملة</b><br>The School Garden Project</p></div>
+     <div class="card" onclick="show('exams')"><h3>📝</h3><p><b>الامتحانات</b><br>7 نماذج تفاعلية</p></div>
+    </div></div>
+   <div class="card"><h2>📊 تقدمك بالتفصيل</h2><div id="proglist">${prog.map(p=>`<p class="muted">${p[0]}: <b>${p[1]}/${p[2]}</b></p>`).join("")}</div></div>
+  </section>`;
+}
+function refreshProgress(){
+  const all=buildAll();let done=0,tot=0;all.forEach(([qid,qs])=>{done+=answered(qid);tot+=qs.length;});
+  const pct=tot?Math.round(done/tot*100):0;
+  const bar=document.getElementById("homebar");if(bar){bar.style.width=pct+"%";document.getElementById("homepct").textContent=pct+"%";}
+  UNITS.forEach(u=>{const el=document.getElementById("prog-drill-"+u.id);if(el)el.textContent=`(${answered("drill-"+u.id)}/${u.drills.length})`;});
+  EXAMS.forEach(e=>{const el=document.getElementById("prog-"+e.id);if(el)el.textContent=`(${answered(e.id)}/${e.qs.length})`;});
+}
+function buildAll(){const a=[];UNITS.forEach(u=>a.push(["drill-"+u.id,u.drills]));STORY.chapters.forEach((c,ci)=>a.push(["storyq-"+ci,c.qs]));EXAMS.forEach(e=>a.push([e.id,e.qs]));return a;}
+nav();
+document.getElementById("main").innerHTML=homeSection()+UNITS.map(unitSection).join("")+storySection()+examsSection();
+refreshProgress();
+</script>
+</body>
+</html>
